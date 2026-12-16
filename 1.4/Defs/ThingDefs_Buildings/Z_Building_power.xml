@@ -2,7 +2,7 @@
 <Defs>
   <ThingDef ParentName="BuildingBase">
     <defName>Z_Power</defName>
-    <label>稳定的恒星能量提取站</label>
+    <label>Z_Star power station</label>
     <ignoreIllegalLabelCharacterConfigError>true</ignoreIllegalLabelCharacterConfigError>
     <thingClass>Building</thingClass>
     <graphicData>
@@ -30,7 +30,7 @@
       <Flammability>0.0</Flammability>
     </statBases>
     <tickerType>Normal</tickerType>
-    <description>稳定的电力供应.</description>
+    <description>Stable stellar energy extraction stations.Stable electricity supply</description>
     <size>(2,2)</size>
     <building>
     </building>
@@ -63,7 +63,7 @@
   </ThingDef>
   <ThingDef ParentName="BuildingBase">
     <defName>Z_Battery</defName>
-    <label>Z_高功率电池</label>
+    <label>Z_Energy storage core</label>
     <thingClass>Building_Battery</thingClass>
     <graphicData>
       <texPath>Things/Building/Power/Battery</texPath>
@@ -94,7 +94,7 @@
       <Flammability>0.0</Flammability>
       <Beauty>1000000</Beauty>
     </statBases>
-    <description>稳定的高蓄能电池，维护方式同原版.</description>
+    <description>SSSSuper! Large - sized battery, internal is a dangerous quantum state, but has a high - strength shell</description>
     <size>(1,2)</size>
     <building>
     </building>
@@ -117,7 +117,7 @@
   </ThingDef>
   <ThingDef ParentName="BuildingBase">
     <defName>Z_PowerMiNi</defName>
-    <label>反物质能量提取站</label>
+    <label>Z_MINI A star power station</label>
     <ignoreIllegalLabelCharacterConfigError>true</ignoreIllegalLabelCharacterConfigError>
     <thingClass>Building</thingClass>
     <graphicData>
@@ -145,7 +145,7 @@
       <Flammability>0.0</Flammability>
     </statBases>
     <tickerType>Normal</tickerType>
-    <description>稳定便携的电力供应.</description>
+    <description>Stable stellar energy extraction stations.Stable electricity supply</description>
     <size>(1,1)</size>
     <building>
     </building>

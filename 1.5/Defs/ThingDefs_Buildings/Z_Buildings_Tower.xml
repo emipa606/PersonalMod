@@ -2,7 +2,7 @@
 <Defs>
   <ThingDef ParentName="BuildingBase">
     <defName>Z_TowerSSS</defName>
-    <label>Z_暴风_蜂巢式磁轨炮台</label>
+    <label>Z_Storm_turret</label>
     <thingClass>Building_TurretGun</thingClass>
     <graphicData>
       <texPath>Things/Building/Turret/Base_Base1</texPath>
@@ -37,8 +37,8 @@
       <li Class="CompProperties_Flickable" />
       <li Class="CompProperties_Breakdownable" />
     </comps>
-    <description>Z_送眼前的一切敌人去见上帝。精确且致命
-level:SSS.</description>
+    <description>Z_Send all enemies in sight to meet their maker. Precise and deadly.
+Level: SSS.</description>
     <passability>PassThroughOnly</passability>
     <pathCost>5</pathCost>
     <fillPercent>0.4</fillPercent>
@@ -62,7 +62,7 @@ level:SSS.</description>
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>Bullet_Z_TurretgunA</defName>
-    <label>Z_磁轨炮集束</label>
+    <label>Z_Magnetic track gun cluster</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Tower01</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -75,12 +75,12 @@ level:SSS.</description>
   </ThingDef>
   <ThingDef ParentName="BaseWeaponTurret">
     <defName>Z_TowerBase1A</defName>
-    <label>Z_四联链式磁轨炮</label>
+    <label>Z_Quadruple-Link Chain-Type Railgun</label>
     <graphicData>
       <texPath>Things/Building/Turret/Tower_Base1</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
-    <description>Z_四联链式磁轨炮.</description>
+    <description>Z_Quadruple-Link Chain-Type Railgun.</description>
     <statBases>
       <AccuracyTouch>0.99</AccuracyTouch>
       <AccuracyShort>0.99</AccuracyShort>
@@ -111,7 +111,7 @@ level:SSS.</description>
   <!--===============================================================================================================================================================================-->
   <ThingDef ParentName="BuildingBase">
     <defName>Z_TowerA</defName>
-    <label>Z_微风_小型蜂巢式磁轨炮台</label>
+    <label>Z_Breeze_turret</label>
     <thingClass>Building_TurretGun</thingClass>
     <graphicData>
       <texPath>Things/Building/Turret/Base_Base2</texPath>
@@ -146,9 +146,10 @@ level:SSS.</description>
       <li Class="CompProperties_Flickable" />
       <li Class="CompProperties_Breakdownable" />
     </comps>
-    <description>Z_防御型平台，顶级射速。
-低伤害但同样致命
-level:A.</description>
+    <description>Breeze_Honeycomb magnetic rail turret
+The fastest shooting frequency
+Damage(DPH):2
+level:A</description>
     <passability>PassThroughOnly</passability>
     <pathCost>5</pathCost>
     <fillPercent>0.4</fillPercent>
@@ -172,7 +173,7 @@ level:A.</description>
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>Bullet_Z_TurretgunB</defName>
-    <label>Z_微风磁轨炮集束</label>
+    <label>Z_Mini Magnetic track gun cluster</label>
     <ignoreIllegalLabelCharacterConfigError>true</ignoreIllegalLabelCharacterConfigError>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Tower02</texPath>
@@ -186,12 +187,12 @@ level:A.</description>
   </ThingDef>
   <ThingDef ParentName="BaseWeaponTurret">
     <defName>Z_TowerBase2A</defName>
-    <label>Z_小型四联链式磁轨炮</label>
+    <label>Z_Small Quadruple Chain-Link Magnetic Railgun</label>
     <graphicData>
       <texPath>Things/Building/Turret/Tower_Base2</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
-    <description>Z_小型四联链式磁轨炮.</description>
+    <description>Z_Small Quadruple Chain-Link Magnetic Railgun.</description>
     <statBases>
       <AccuracyTouch>1</AccuracyTouch>
       <AccuracyShort>1</AccuracyShort>

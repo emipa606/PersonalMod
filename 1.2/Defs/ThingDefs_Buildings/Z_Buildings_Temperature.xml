@@ -2,7 +2,7 @@
 <Defs>
   <ThingDef ParentName="BuildingBase">
     <defName>Z_Heater</defName>
-    <label>Z_加热器ex</label>
+    <label>Z_heater ex</label>
     <thingClass>Building_Heater</thingClass>
     <graphicData>
       <texPath>Things/Building/Wendu/Z_Heater</texPath>
@@ -36,7 +36,7 @@
       <Flammability>1.0</Flammability>
     </statBases>
     <tickerType>Rare</tickerType>
-    <description>一个改造过的加热器。可以自动开关以达到设定的目标温度。.</description>
+    <description>A modified efficient heater with very low power consumption</description>
     <costList>
       <Steel>35</Steel>
       <ComponentIndustrial>1</ComponentIndustrial>
@@ -67,7 +67,7 @@
   </ThingDef>
   <ThingDef ParentName="BuildingBase">
     <defName>CoolerP</defName>
-    <label>Z_工业空调ex</label>
+    <label>Z_cooler ex</label>
     <thingClass>Building_Cooler</thingClass>
     <graphicData>
       <texPath>Things/Building/Wendu/Z_Cooler</texPath>
@@ -93,7 +93,7 @@
       <Flammability>0.0</Flammability>
     </statBases>
     <tickerType>Rare</tickerType>
-    <description>一个经过精心改造的控温装置，可用干中央空调或者制造冷库，不可燃.</description>
+    <description>A modified efficient cooler with very low power consumption.</description>
     <costList>
       <Steel>60</Steel>
       <ComponentIndustrial>1</ComponentIndustrial>

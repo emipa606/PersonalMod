@@ -2,8 +2,10 @@
 <Defs>
   <ThingDef ParentName="ApparelBase">
     <defName>Z_ShieldBelt</defName>
-    <label>Z_护盾腰带</label>
-    <description>琉华魔改版护盾腰带再魔改版，可持枪。.</description>
+    <label>Z_ShieldBelt</label>
+    <description>Z_ShieldBelt.
+High durability.Shield recovery is very fast.
+You can shoot at the same time.</description>
     <thingClass>Vanya_Test.Vanya_ShieldBelt</thingClass>
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/ShieldBelt/ShieldBelt</texPath>
